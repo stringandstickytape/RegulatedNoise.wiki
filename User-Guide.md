@@ -6,3 +6,5 @@ You can also:
 * access pricing data, and enter OCR corrections, via a webserver using your phone or tablet - so you needn't constantly flip between apps
 
 [1. Installation](1. Installation)
+
+[2. Capturing Price Data] (2. Capturing Price Data)
